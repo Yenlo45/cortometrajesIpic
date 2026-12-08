@@ -1,0 +1,44 @@
+body {
+    background-color: #181818;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+header {
+    background-color: #252525;
+    padding: 15px;
+    text-align: center;
+}
+
+.contenedor {
+    max-width: 800px;
+    margin: 30px, auto;
+    padding: 20px;
+}
+
+video {
+    width: 100%; /* 100% se refiere a que el tamaño del video se 
+    adapta a todo lo ancho de la pantalla, pero depende de la posición del objeto*/
+    border-radius: 10px;
+    background-color: black;
+}
+
+.botones {
+    display: flex;
+    justify-content: center;
+    gap: 10px; /* espacio que hay entre objetos de manera horizontal */
+}
+
+button {
+    background-color: #dc3545;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: #a71d2a;
+}

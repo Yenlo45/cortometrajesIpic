@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Videos</title>
+
+    <link rel="stylesheet" href="style.css">
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+<script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+
+</head>
+<body>
+    <nav class="navbar sm:navbar-expand bg-1 fg-2">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index2.html">INICIO</a>
+    <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon" aria-hidden="true"></span>
+    </button>
+    <dialog class="drawer drawer-end" id="navbarNav" aria-labelledby="navbarNavLabel">
+      <div class="drawer-header">
+        <h5 class="drawer-title" id="navbarNavLabel">Menu</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+      </div>
+      <div class="drawer-body">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html">Programación 1</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Ejecutivo 1</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Programación 3</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Ejecutivo 3</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Programación 5</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Ejecutivo 5</a>
+          </li>
+        </ul>
+      </div>
+    </dialog>
+  </div>
+</nav>
+    <header>
+        <h1>Reproductor de videos</h1>
+        <br>
+    </header>
+    <div class="contenedor">
+        <video id="reproductor" controls>
+            <!-- con source y src coloca el link del video a reproducir -->
+            <source src="video1.mp4" type="video/mp4">
+        </video>
+
+        <h2 id="titulo">Cacahuatazo</h2>
+
+        <div class="botones">
+            <button onclick="cambiarVideo('video1.mp4', 'Cacahuatazo')">
+                Video 1
+            </button>
+            <button onclick="cambiarVideo('video2.mp4', 'La caida de Edgar')">
+                Video 2
+            </button>
+            <button onclick="cambiarVideo('video3.mp4', 'Señor gool')">
+                Video 3
+            </button>
+        </div>
+    </div>
+
+    <script>
+        //Dentro de una función podemos declarar variables iniciales, las cuales se
+        //llenan o cambian cuando se manda a llamar dicha función
+        function cambiarVideo(archivo, nombre){
+            //document.getElementById: manipula un objeto de HTML a Javascript por medio
+            //del id de la etiqueta HTML
+            let video = document.getElementById("reproductor");
+            video.src = archivo;
+            video.play();
+            //con text.Content podemos cambiar el texto de una etiquta de HTML
+            document.getElementById("titulo").textContent = nombre;
+        }
+    </script>
+</body>
+</html>
